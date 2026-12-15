@@ -80210,6 +80210,5503 @@
    "sent": false,
    "t": "Demiryolu Hattı Bakım Onarımcısı",
    "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T16:59:42+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "akade",
+    "ihtis",
+    "unive",
+    "yukse"
+   ],
+   "sent": false,
+   "t": "Yüksek İhtisas Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı",
+   "why": "akademik kadro"
+  },
+  {
+   "d": "2026-12-15T16:59:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogu",
+    "gorev",
+    "ogret",
+    "orta",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "arast",
+    "dogu",
+    "gorev",
+    "orta",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogu",
+    "ogret",
+    "orta",
+    "tekni",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "haldu",
+    "ibn",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "haldu",
+    "ibn",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:43+00:00",
+   "dec": "skip",
+   "k": "bilisim",
+   "o": [
+    "bilis",
+    "hacet",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Hacettepe Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T16:59:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gires",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Giresun Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:43+00:00",
+   "dec": "skip",
+   "k": "bilisim",
+   "o": [
+    "adale",
+    "bakan",
+    "bilis"
+   ],
+   "sent": false,
+   "t": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T16:59:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "istan",
+    "ogret",
+    "topka",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İstanbul Topkapı Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "istan",
+    "ogret",
+    "topka",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İstanbul Topkapı Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "kapad",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Kapadokya Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kapad",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Kapadokya Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T16:59:44+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "artuk",
+    "mardi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Mardin Artuklu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T16:59:46+00:00",
+   "dec": "check",
+   "k": "",
+   "o": [
+    "adale",
+    "bakan",
+    "muhen"
+   ],
+   "sent": true,
+   "t": "Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı",
+   "why": "kabul edilen bölümler arasında bilgisayar/yazılım geçiyor; bölüm şartını kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "adale",
+    "bakan"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ MÜHENDİS ALIM İLANI 657 sayılı Devlet Memurları Kanununun 4/B maddesi kapsamında, 06.06.1978 tarihli ve 7/157",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gires",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "bilisim",
+   "o": [
+    "hacet",
+    "unive"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "istan",
+    "topka",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kapad",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "artuk",
+    "mardi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "4/B (SÖZLEŞMELİ) PERSONEL ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ahmet",
+    "cesit",
+    "cevri",
+    "haldu",
+    "ibn",
+    "pdf",
+    "sali",
+    "unive",
+    "yapil"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogu",
+    "orta",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ARAŞTIRMA GÖREVLİSİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Y",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:00:10+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "diske",
+    "ihtis",
+    "sali",
+    "salih",
+    "unive",
+    "yukse"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:00:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "makin",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Makine Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:37+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:38+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:39+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:39+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "endus",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "endus",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "endus",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elekt",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elekt",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elekt",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:41+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:42+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cevre",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Çevre Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:42+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cevre",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Çevre Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:43+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "besle",
+    "diyet"
+   ],
+   "sent": false,
+   "t": "Diyetisyen (Beslenme Uzmanı)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ambar",
+    "depo",
+    "gorev"
+   ],
+   "sent": false,
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ambar",
+    "depo",
+    "gorev"
+   ],
+   "sent": false,
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeolo",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeolo",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ambar",
+    "depo",
+    "gorev"
+   ],
+   "sent": false,
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeolo",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Arşivci",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Harita Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "insaa",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "mesle",
+    "muhas"
+   ],
+   "sent": false,
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "insaa",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeofi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeofizik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kimya",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Kimya Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "enerj",
+    "muhen",
+    "siste"
+   ],
+   "sent": false,
+   "t": "Enerji Sistemleri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Harita Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "insaa",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeofi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeofizik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "mesle",
+    "muhas"
+   ],
+   "sent": false,
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "asist",
+    "buro",
+    "yonet"
+   ],
+   "sent": false,
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "muhen",
+    "ziraa"
+   ],
+   "sent": false,
+   "t": "Ziraat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "muhen",
+    "ziraa"
+   ],
+   "sent": false,
+   "t": "Ziraat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "makin",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Makine Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:00:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "mesle",
+    "muhas"
+   ],
+   "sent": false,
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:52+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:52+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:53+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "labor",
+    "tekni",
+    "tibbi"
+   ],
+   "sent": false,
+   "t": "Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:54+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:54+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "asist",
+    "buro",
+    "yonet"
+   ],
+   "sent": false,
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:55+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "asist",
+    "buro",
+    "yonet"
+   ],
+   "sent": false,
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:00:55+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:01:34+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "akade",
+    "ihtis",
+    "unive",
+    "yukse"
+   ],
+   "sent": false,
+   "t": "Yüksek İhtisas Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı",
+   "why": "akademik kadro"
+  },
+  {
+   "d": "2026-12-15T17:01:34+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogu",
+    "gorev",
+    "ogret",
+    "orta",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:34+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "arast",
+    "dogu",
+    "gorev",
+    "orta",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:34+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogu",
+    "ogret",
+    "orta",
+    "tekni",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "haldu",
+    "ibn",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "haldu",
+    "ibn",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:35+00:00",
+   "dec": "skip",
+   "k": "bilisim",
+   "o": [
+    "bilis",
+    "hacet",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Hacettepe Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gires",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Giresun Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:35+00:00",
+   "dec": "skip",
+   "k": "bilisim",
+   "o": [
+    "adale",
+    "bakan",
+    "bilis"
+   ],
+   "sent": false,
+   "t": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "istan",
+    "ogret",
+    "topka",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İstanbul Topkapı Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "istan",
+    "ogret",
+    "topka",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İstanbul Topkapı Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "kapad",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Kapadokya Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kapad",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Kapadokya Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:36+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "artuk",
+    "mardi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Mardin Artuklu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:37+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "engel",
+    "eski",
+    "hukum",
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı",
+   "why": "engelli kontenjanı"
+  },
+  {
+   "d": "2026-12-15T17:01:37+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "cumhu",
+    "guven",
+    "siber"
+   ],
+   "sent": false,
+   "t": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ogret",
+    "sirna",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Şırnak Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "demir",
+    "elema",
+    "ogret",
+    "suley",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "kocae",
+    "sagli",
+    "tekno",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "demir",
+    "ogret",
+    "suley",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "kirkl",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Kırklareli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "kafka",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Kafkas Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kirkl",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "atlas",
+    "istan",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İstanbul Atlas Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakan",
+    "icisl",
+    "sure",
+    "uzati"
+   ],
+   "sent": false,
+   "t": "Süre Uzatımı İlanı ( İçişleri Bakanlığı )",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:39+00:00",
+   "dec": "check",
+   "k": "sozlesmeli personel",
+   "o": [
+    "gazi",
+    "unive"
+   ],
+   "sent": true,
+   "t": "Gazi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı uygun: “…ise sunulmasi. * tum islemler suresince is sagligi ve guvenligi kurallarina riayet etmek; kullanilan tu…”; yaş şartını ilandaki tarih ve ifadeye göre kontrol edin; boy şartı metinden net çıkarılamadı; KPSS puan türü ve sıralama koşulunu kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:01:39+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "atatu",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Atatürk Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakan",
+    "gorev",
+    "guven",
+    "korum",
+    "orman",
+    "tarim"
+   ],
+   "sent": false,
+   "t": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Koruma ve Güvenlik Görevlisi Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "balik",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Balıkesir Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "adnan",
+    "iptal",
+    "mende",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı ( Adnan Menderes Üniversitesi Rektörlüğü )",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:40+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "akade",
+    "mudan",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Mudanya Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "why": "akademik kadro"
+  },
+  {
+   "d": "2026-12-15T17:01:40+00:00",
+   "dec": "check",
+   "k": "sozlesmeli personel",
+   "o": [
+    "marma",
+    "unive"
+   ],
+   "sent": true,
+   "t": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı uygun: “…s) egitim ogrencisi kaydi bulunmamak ve herhangi bir lisans ve/veya onlisans mezuniyeti bulunmamak.…”; KPSS puan türü ve sıralama koşulunu kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:01:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "kocae",
+    "sagli",
+    "tekno",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakan",
+    "hazin",
+    "maliy"
+   ],
+   "sent": false,
+   "t": "Hazine ve Maliye Bakanlığı Sınav Duyurusu",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:40+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "canak",
+    "mart",
+    "onsek",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bogaz",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Boğaziçi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "antal",
+    "belek",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Antalya Belek Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "ogret",
+    "sinop",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Sinop Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ogret",
+    "sinop",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Sinop Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "kocae",
+    "ogret",
+    "sagli",
+    "tekno",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kocae",
+    "ogret",
+    "sagli",
+    "tekno",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:42+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "duzen",
+    "kurum",
+    "nukle"
+   ],
+   "sent": false,
+   "t": "Nükleer Düzenleme Kurumundan Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:42+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "beled",
+    "bozko",
+    "nigde",
+    "zabit"
+   ],
+   "sent": false,
+   "t": "Niğde İli Bozköy Belediye Başkanlığından Zabıta Memuru Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:42+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "beled",
+    "karab",
+    "safra"
+   ],
+   "sent": false,
+   "t": "Karabük İli Safranbolu Belediye Başkanlığından Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı ( Mersin Üniversitesi Rektörlüğü )",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "iptal",
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı ( Mersin Üniversitesi Rektörlüğü )",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilim",
+    "gorev",
+    "istan",
+    "myo",
+    "ogret",
+    "sagli",
+    "sosya"
+   ],
+   "sent": false,
+   "t": "İstanbul Sağlık ve Sosyal Bilimler MYO Müdürlüğü Öğretim Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ankar",
+    "bayra",
+    "haci",
+    "iptal",
+    "unive",
+    "veli"
+   ],
+   "sent": false,
+   "t": "İptal İlanı ( Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü )",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:43+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "bursa",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "alaad",
+    "alany",
+    "elema",
+    "keyku",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "alaad",
+    "alany",
+    "keyku",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:43+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "munzu",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Munzur Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "birun",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ankar",
+    "bayra",
+    "haci",
+    "ogret",
+    "unive",
+    "uyesi",
+    "veli"
+   ],
+   "sent": false,
+   "t": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:44+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "beled",
+    "istan",
+    "zabit",
+    "zeyti"
+   ],
+   "sent": false,
+   "t": "İstanbul İli Zeytinburnu Belediye Başkanlığından Zabıta Memuru Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "inonu",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İnönü Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "inonu",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İnönü Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "unive",
+    "yedit"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı ( Yeditepe Üniversitesi Rektörlüğü )",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:45+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "akade",
+    "piri",
+    "reis",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Piri Reis Üniversitesi Rektörlüğü Akademik Personel alım İlanı",
+   "why": "akademik kadro"
+  },
+  {
+   "d": "2026-12-15T17:01:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakan",
+    "kultu",
+    "resto",
+    "turiz"
+   ],
+   "sent": false,
+   "t": "Kültür ve Turizm Bakanlığından Sözleşmeli Restoratör Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:45+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "bilim",
+    "sivas",
+    "tekno",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:45+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "atanm",
+    "defa",
+    "ilk",
+    "uzere"
+   ],
+   "sent": false,
+   "t": "İlk Defa Atanmak Üzere Memur Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "istin",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İstinye Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "istin",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İstinye Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "arast",
+    "bursa",
+    "gorev",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Bursa Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gires",
+    "iptal",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı ( Giresun Üniversitesi Rektörlüğü )",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bursa",
+    "ogret",
+    "tekni",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Bursa Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:46+00:00",
+   "dec": "check",
+   "k": "sozlesmeli personel",
+   "o": [
+    "alaad",
+    "alany",
+    "keyku",
+    "unive"
+   ],
+   "sent": true,
+   "t": "Alanya Alaaddin Keykubat Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı uygun: “…c) br01 buro personeli 2026 kpss p3 5 - kamu yonetimi, uluslararasi iliskiler, iktisat, islet…”; KPSS puan sıralamasını ve taban puanı ilandan kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:01:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı (Mersin Üniversitesi Rektörlüğünden)",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:47+00:00",
+   "dec": "check",
+   "k": "sozlesmeli personel",
+   "o": [
+    "cerra",
+    "istan",
+    "unive"
+   ],
+   "sent": true,
+   "t": "T.C. İstanbul Üniversitesi Cerrahpaşa Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı uygun: “…alindigindan basvuru tarihi itibariyle herhangi bir onlisans veya lisans programlarinda kayitli ogrenci ve yukse…”; bu KPSS puan türü profilinizde kayıtlı değil"
+  },
+  {
+   "d": "2026-12-15T17:01:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ogret",
+    "unive",
+    "uyesi",
+    "yedit"
+   ],
+   "sent": false,
+   "t": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "ogret",
+    "unive",
+    "yedit"
+   ],
+   "sent": false,
+   "t": "Yeditepe Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "arast",
+    "gorev",
+    "kapad",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Kapadokya Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "akden",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Akdeniz Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "beled",
+    "duzel",
+    "mucur"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı (Mucur Belediye Başkanlığı)",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gebze",
+    "ogret",
+    "tekni",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "arast",
+    "beyke",
+    "gorev",
+    "istan",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İstanbul Beykent Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "beyke",
+    "istan",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İstanbul Beykent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:48+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "beled",
+    "gered",
+    "zabit"
+   ],
+   "sent": false,
+   "t": "Gerede Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "gebze",
+    "ogret",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "adana",
+    "alpar",
+    "bilim",
+    "ogret",
+    "tekno",
+    "turke",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:49+00:00",
+   "dec": "skip",
+   "k": "mufettis yardimci",
+   "o": [
+    "karay",
+    "mufet"
+   ],
+   "sent": false,
+   "t": "Karayolları Genel Müdürlüğünden Müfettiş Yardımcısı Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:49+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "selcu",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Selçuk Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "ekono",
+    "tekno",
+    "tobb",
+    "unive"
+   ],
+   "sent": false,
+   "t": "TOBB Ekonomi ve Teknoloji Üniversitesi (Düzeltme İlanı)",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Mersin Üniversitesi (Düzeltme İlanı)",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "halic",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Haliç Üniversitesi Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "alany",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Alanya Üniversitesi Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "karam",
+    "mehme",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gires",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Giresun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "batma",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Batman Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:51+00:00",
+   "dec": "check",
+   "k": "personel",
+   "o": [
+    "ajans",
+    "anado",
+    "kalki",
+    "kuzey"
+   ],
+   "sent": true,
+   "t": "Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
+   "why": "bölüm şartı uygun: “…ayisi (azami) isletme, iktisat, maliye, kamu yonetimi, uluslararasi ticaret ve isletmecilik,…”; yaş şartını ilandaki tarih ve ifadeye göre kontrol edin; KPSS puan türü ve sıralama koşulunu kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:01:52+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bahce",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Bahçeşehir Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:52+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "karad",
+    "ogret",
+    "tekni",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Karadeniz Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:52+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "unive",
+    "usak"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı (Uşak Üniversitesi Rektörlüğü)",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:52+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "duzel",
+    "unive",
+    "usak"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı (Uşak Üniversitesi Rektörlüğü)",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:52+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "mersi",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Mersin Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:53+00:00",
+   "dec": "ok",
+   "k": "",
+   "o": [
+    "alina",
+    "birey",
+    "danis",
+    "hizme"
+   ],
+   "sent": true,
+   "t": "Bireysel danışmanlık hizmeti alınacaktır",
+   "why": "bölüm şartı uygun: “…hale referans no: gdoiz-c2-cs-indv-78 / is sagligi ve guvenligi uzmani dunya bankasi finansmanli turkiy…”"
+  },
+  {
+   "d": "2026-12-15T17:01:53+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ekono",
+    "ogret",
+    "tekno",
+    "tobb",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:53+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "mersi",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Mersin Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:53+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bandi",
+    "elema",
+    "eylul",
+    "ogret",
+    "onyed",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:53+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bandi",
+    "eylul",
+    "ogret",
+    "onyed",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Bandırma Onyedi Eylül Üniversitesi Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:53+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "akade",
+    "istan",
+    "meden",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İstanbul Medeniyet Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı",
+   "why": "akademik kadro"
+  },
+  {
+   "d": "2026-12-15T17:01:54+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "beled",
+    "berga",
+    "duzel",
+    "izmir"
+   ],
+   "sent": false,
+   "t": "Düzeltme İlanı (İzmir İli Bergama Belediye Başkanlığı)",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:54+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "beled",
+    "kirse",
+    "mucur"
+   ],
+   "sent": false,
+   "t": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:54+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ankar",
+    "bayra",
+    "elema",
+    "haci",
+    "ogret",
+    "unive",
+    "veli"
+   ],
+   "sent": false,
+   "t": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:54+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gedik",
+    "istan",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İstanbul Gedik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:54+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ankar",
+    "iptal",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı (Ankara Üniversitesi Rektörlüğü)",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:54+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "gedik",
+    "istan",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İstanbul Gedik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:55+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "akade",
+    "ankar",
+    "bilim",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Ankara Bilim Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "why": "akademik kadro"
+  },
+  {
+   "d": "2026-12-15T17:01:55+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "aciba",
+    "ali",
+    "aydin",
+    "iptal",
+    "mehme",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Acıbadem Mehmet Ali Aydınlar Üniversitesi (İptal İlanı)",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:55+00:00",
+   "dec": "skip",
+   "k": "mufettis yardimci",
+   "o": [
+    "idare",
+    "iski",
+    "istan",
+    "kanal"
+   ],
+   "sent": false,
+   "t": "Müfettiş Yardımcısı Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:55+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cukur",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Çukurova Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:55+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "ogret",
+    "unive",
+    "yalov"
+   ],
+   "sent": false,
+   "t": "Yalova Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:55+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cukur",
+    "gorev",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Çukurova Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:56+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "halis",
+    "iptal",
+    "nigde",
+    "omer",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı (Niğde Ömer Halisdemir Üniversitesi Rektörlüğü)",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:56+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "erbak",
+    "iptal",
+    "necme",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı (Necmettin Erbakan Üniversitesi Rektörlüğü)",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:56+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "erbak",
+    "necme",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Necmettin Erbakan Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:56+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "elema",
+    "istan",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İstanbul Bilgi Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:57+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "istan",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "İstanbul Bilgi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:57+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "birli",
+    "mensu",
+    "mesle",
+    "mimar",
+    "muhen",
+    "odala",
+    "odasi",
+    "orman",
+    "serbe",
+    "turk"
+   ],
+   "sent": false,
+   "t": "Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından Serbest Meslek Mensupluğu Sınav İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:57+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "devle",
+    "gelir",
+    "idare"
+   ],
+   "sent": false,
+   "t": "Gelir İdaresi Başkanlığından Devlet Gelir Uzman Yardımcısı Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:57+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "bandi",
+    "eylul",
+    "onyed",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:57+00:00",
+   "dec": "skip",
+   "k": "bilisim",
+   "o": [
+    "alman",
+    "bilis",
+    "turk",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:57+00:00",
+   "dec": "skip",
+   "k": "mufettis yardimci",
+   "o": [
+    "iski",
+    "mufet"
+   ],
+   "sent": false,
+   "t": "İSKİ Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:58+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "halic",
+    "ogret",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Haliç Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:58+00:00",
+   "dec": "skip",
+   "k": "mufettis yardimci",
+   "o": [
+    "bakan",
+    "kurul",
+    "mufet",
+    "sagli",
+    "tefti"
+   ],
+   "sent": false,
+   "t": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığı Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:58+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "halic",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Haliç Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:58+00:00",
+   "dec": "check",
+   "k": "memur",
+   "o": [
+    "beled",
+    "bursa",
+    "buyuk",
+    "zabit"
+   ],
+   "sent": true,
+   "t": "Bursa Büyükşehir Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "why": "bölüm şartı uygun: “…im veren fakultelerin isletme, iktisat, kamu yonetimi, siyaset bilimi ve kamu yonetimi veya m…”; olası uyumsuzluk; başvurmadan önce ilanı kontrol edin: yaş sınırı karşılanmıyor"
+  },
+  {
+   "d": "2026-12-15T17:01:58+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "basya",
+    "beled"
+   ],
+   "sent": false,
+   "t": "Başyayla Belediye Başkanlığı Memur Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:59+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "beled",
+    "bozko",
+    "iptal"
+   ],
+   "sent": false,
+   "t": "İptal İlanı (Bozköy Belediye Başkanlığı)",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:01:59+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilim",
+    "elema",
+    "gazia",
+    "islam",
+    "ogret",
+    "tekno",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:01:59+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "bakan",
+    "ensti",
+    "orman",
+    "tarim",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:59+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "kurum",
+    "rekab"
+   ],
+   "sent": false,
+   "t": "Rekabet Kurumu Başkanlığından Uzman Yardımcısı Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:01:59+00:00",
+   "dec": "check",
+   "k": "",
+   "o": [
+    "adayl",
+    "bakan",
+    "icisl",
+    "kayma"
+   ],
+   "sent": true,
+   "t": "İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
+   "why": "bölüm şartı uygun: “…uluslararasi iliskiler, siyaset bilimi, kamu yonetimi, iktisat, isletme, maliye, finans, ekon…”; KPSS puan türü ve sıralama koşulunu kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:02:00+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "cumhu",
+    "sanay",
+    "savun"
+   ],
+   "sent": false,
+   "t": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığından Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:02:00+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "beled",
+    "ula",
+    "zabit"
+   ],
+   "sent": false,
+   "t": "Ula Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:02:00+00:00",
+   "dec": "check",
+   "k": "memur",
+   "o": [
+    "beled",
+    "gundo"
+   ],
+   "sent": true,
+   "t": "Gündoğmuş Belediye Başkanlığı Memur Alım İlanı",
+   "why": "bölüm şartı uygun: “…ans duzeyinde egitim veren fakultelerin kamu yonetimi, siyaset bilimi ve kamu yonetimi, yerel…”; yaş şartını ilandaki tarih ve ifadeye göre kontrol edin; KPSS puan türü ve sıralama koşulunu kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:02:00+00:00",
+   "dec": "check",
+   "k": "personel",
+   "o": [
+    "beled",
+    "tanob"
+   ],
+   "sent": true,
+   "t": "Tanoba Belediye Başkanlığı Personel Alım İlanı",
+   "why": "kabul edilen bölümler ilan ekindeki tabloda; bölüm şartını kontrol edin"
+  },
+  {
+   "d": "2026-12-15T17:02:00+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "beled",
+    "bozko"
+   ],
+   "sent": false,
+   "t": "Bozköy Belediye Başkanlığı Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:02:01+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "aksek",
+    "beled"
+   ],
+   "sent": false,
+   "t": "Akseki Belediye Başkanlığı Memur Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:02:01+00:00",
+   "dec": "check",
+   "k": "memur",
+   "o": [
+    "beled",
+    "gazio",
+    "zabit"
+   ],
+   "sent": true,
+   "t": "Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "why": "bölüm şartı uygun: “…isans duzeyinde egitim veren kurumlarin kamu yonetimi, yerel yonetimler, isletme, siyaset bil…”; olası uyumsuzluk; başvurmadan önce ilanı kontrol edin: yaş sınırı karşılanmıyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "adale",
+    "bakan"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ MÜHENDİS ALIM İLANI 657 sayılı Devlet Memurları Kanununun 4/B maddesi kapsamında, 06.06.1978 tarihli ve 7/157",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "gires",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "bilisim",
+   "o": [
+    "hacet",
+    "unive"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "istan",
+    "topka",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kapad",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "artuk",
+    "mardi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "4/B (SÖZLEŞMELİ) PERSONEL ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ahmet",
+    "cesit",
+    "cevri",
+    "haldu",
+    "ibn",
+    "pdf",
+    "sali",
+    "unive",
+    "yapil"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogu",
+    "orta",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ARAŞTIRMA GÖREVLİSİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Y",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "diske",
+    "ihtis",
+    "sali",
+    "salih",
+    "unive",
+    "yukse"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "cumhu",
+    "guven",
+    "siber"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI 14.12.2026 “PAZARTESİ” NAMIK 12831 “RESİM” “ÇEŞİTLİ İLANLAR” 2 14.12.2026 “PAZARTES",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "balik",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakan",
+    "orman",
+    "tarim"
+   ],
+   "sent": false,
+   "t": "2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI) ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "İŞÇİ (ENGELLİ VE ESKİ HÜKÜMLÜ/TMY) ALIM İLANI",
+   "why": "engelli kontenjanı"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "atatu",
+    "unive"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanununun 4'üncü maddesinin B fıkrasına göre Üniversitemiz em",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "atlas",
+    "cesit",
+    "diske",
+    "istan",
+    "pazar",
+    "salih",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "diske",
+    "kafka",
+    "pazar",
+    "salih",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "cevir",
+    "demir",
+    "ebys",
+    "ilanl",
+    "pazar",
+    "pdf",
+    "suley",
+    "unive",
+    "yalci"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI 2",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "cevir",
+    "ebys",
+    "ilanl",
+    "pazar",
+    "pdf",
+    "sirna",
+    "unive",
+    "yalci"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI (2026-06)",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakan",
+    "icisl"
+   ],
+   "sent": false,
+   "t": "SÜRE UZATIM İLANI 23.11.2026 tarihli 33439 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan, 07-11 Aralık 2026 tari",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "adnan",
+    "aydin",
+    "mende",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İPTAL İLANI 31.12.2019 tarihli ve 30995 sayılı Resmî Gazete’de yayımlanan Araştırma Görevlisi Kadro İlanında yer alan 2 ",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kocae",
+    "sagli",
+    "tekno",
+    "unive"
+   ],
+   "sent": false,
+   "t": "DÜZELTME İLANI 10.12.2026 tarihli 33456 sayılı Resmi Gazetede aslına uygun olarak yayımlanan Üniversitemiz Mühendislik v",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "cumar",
+    "diske",
+    "kirkl",
+    "salih",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "antal",
+    "belek",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "canak",
+    "mart",
+    "onsek",
+    "unive"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ PERSONEL (657 SAYILI KANUNUN 4/B MADDESİ) ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakan",
+    "hazin",
+    "maliy"
+   ],
+   "sent": false,
+   "t": "STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI İLANI 1-SINAVA İLİŞKİN BİLGİLER: Hazine ve Maliye Bakanlığı Muhasebat Genel",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bogaz",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilim",
+    "sagli",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İPTAL İLANI",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kocae",
+    "sagli",
+    "tekno",
+    "unive"
+   ],
+   "sent": false,
+   "t": "DÜZELTME İLANI 10.12.2026 tarihli 33456 sayılı Resmi Gazetede aslına uygun olarak yayımlanan Üniversitemiz Diş Hekimliği",
+   "why": "düzeltme duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "cuma",
+    "diske",
+    "mudan",
+    "salih",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İPTAL İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan “Öğretim Üyesi” ilanında aşağıdaki tabloda bil",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "bursa",
+    "tekni",
+    "unive"
+   ],
+   "sent": false,
+   "t": "4/B SÖZLEŞMELİ PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrası kapsamında sözle",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilim",
+    "istan",
+    "mesle",
+    "sagli",
+    "sosya",
+    "yukse"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM GÖREVLİSİ ALIM İLANI",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "beled",
+    "karab",
+    "safra"
+   ],
+   "sent": false,
+   "t": "İLK DEFA ATANMAK ÜZERE SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "beled",
+    "bozko",
+    "nigde"
+   ],
+   "sent": false,
+   "t": "İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "duzen",
+    "kurum",
+    "nukle"
+   ],
+   "sent": false,
+   "t": "NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI GENEL AÇIKLAMALAR",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "alaad",
+    "alany",
+    "keyku",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI (2026/04) 10.12.2026 “PERŞEMBE” AYŞEGÜL 12657 “FİLM” “ÇEŞİTLİ İLANLAR” 2 10.12.2026 “PERŞEMBE” ",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cesit",
+    "cevir",
+    "ebys",
+    "ilanl",
+    "kocae",
+    "pdf",
+    "perse",
+    "sagli",
+    "tekno",
+    "unive",
+    "yalci"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "sinop",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "beled",
+    "istan",
+    "zeyti"
+   ],
+   "sent": false,
+   "t": "İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ankar",
+    "bayra",
+    "haci",
+    "unive",
+    "veli"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "birun",
+    "carsa",
+    "cesit",
+    "diske",
+    "salih",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "inonu",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-15T17:04:06+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "munzu",
+    "unive"
+   ],
+   "sent": false,
+   "t": "657 / 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI 09.12.2026 “ÇARŞAMBA” AYŞEGÜL 12618 “FİLM” “ÇEŞİTLİ İLANLAR” 2 09.12.2026 “ÇARŞ",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:29+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:30+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:30+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:31+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:31+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:32+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "dogal",
+    "gaz",
+    "muhen",
+    "petro"
+   ],
+   "sent": false,
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:32+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "makin",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Makine Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:32+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:32+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:32+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:33+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:33+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:33+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:33+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:34+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:34+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:34+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:34+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "endus",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "endus",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "endus",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elekt",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:35+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elekt",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elekt",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:36+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:36+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilgi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:37+00:00",
+   "dec": "skip",
+   "k": "uzman yardimci",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:37+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cevre",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Çevre Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:37+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "cevre",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Çevre Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:38+00:00",
+   "dec": "skip",
+   "k": "memur",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "besle",
+    "diyet"
+   ],
+   "sent": false,
+   "t": "Diyetisyen (Beslenme Uzmanı)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ambar",
+    "depo",
+    "gorev"
+   ],
+   "sent": false,
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:38+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ambar",
+    "depo",
+    "gorev"
+   ],
+   "sent": false,
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeolo",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeolo",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "ambar",
+    "depo",
+    "gorev"
+   ],
+   "sent": false,
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeolo",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:39+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "petro",
+    "turki"
+   ],
+   "sent": false,
+   "t": "Arşivci",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Harita Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "insaa",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:40+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "mesle",
+    "muhas"
+   ],
+   "sent": false,
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "insaa",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeofi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeofizik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:41+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "kimya",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Kimya Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "enerj",
+    "muhen",
+    "siste"
+   ],
+   "sent": false,
+   "t": "Enerji Sistemleri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Harita Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "insaa",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:42+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "jeofi",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Jeofizik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "mesle",
+    "muhas"
+   ],
+   "sent": false,
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:43+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "asist",
+    "buro",
+    "yonet"
+   ],
+   "sent": false,
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "muhen",
+    "ziraa"
+   ],
+   "sent": false,
+   "t": "Ziraat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "muhen",
+    "ziraa"
+   ],
+   "sent": false,
+   "t": "Ziraat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:44+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "makin",
+    "muhen"
+   ],
+   "sent": false,
+   "t": "Makine Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-15T17:04:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "elema",
+    "mesle",
+    "muhas"
+   ],
+   "sent": false,
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:45+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "harit",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "labor",
+    "tekni",
+    "tibbi"
+   ],
+   "sent": false,
+   "t": "Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:46+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "asist",
+    "buro",
+    "yonet"
+   ],
+   "sent": false,
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "asist",
+    "buro",
+    "yonet"
+   ],
+   "sent": false,
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "diger",
+    "tekni"
+   ],
+   "sent": false,
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:47+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:48+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:49+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:50+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:51+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:51+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:51+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:51+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:52+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:52+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:52+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:52+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:53+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:55+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:56+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:56+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:57+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:57+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:57+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:58+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:58+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:58+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:59+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:59+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:04:59+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:00+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:00+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:00+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:00+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:01+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:01+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:01+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:01+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:02+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:02+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:02+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:03+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:03+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:03+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:03+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:04+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:04+00:00",
+   "dec": "skip",
+   "k": "isci",
+   "o": [
+    "islet",
+    "tcdd"
+   ],
+   "sent": false,
+   "t": "Beden İşçisi (Genel)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:04+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:05+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  {
+   "d": "2026-12-15T17:05:05+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bakim",
+    "demir",
+    "hatti",
+    "onari"
+   ],
+   "sent": false,
+   "t": "Demiryolu Hattı Bakım Onarımcısı",
+   "why": "meslek alanınızla ilgili değil"
   }
  ],
  "health": {
@@ -80239,8 +85736,8 @@
    "fails": 0
   }
  },
- "heartbeat": "2026-12-14",
- "last_scan": "2026-12-14T17:18:19+00:00",
+ "heartbeat": "2026-12-15",
+ "last_scan": "2026-12-15T17:11:23+00:00",
  "seen": {
   "ilangov": {
    "1973572": "2026-10-18T18:55:34+00:00",
@@ -80472,7 +85969,7 @@
    "2274512": "2026-11-02T23:11:09+00:00",
    "2274513": "2026-11-02T23:11:07+00:00",
    "2274517": "2026-11-02T23:11:07+00:00",
-   "2274518": "2026-12-14T17:18:19+00:00",
+   "2274518": "2026-12-15T17:11:23+00:00",
    "2274523": "2026-11-02T23:11:07+00:00",
    "2274524": "2026-11-02T23:11:07+00:00",
    "2274583": "2026-11-02T23:11:07+00:00",
@@ -80518,10 +86015,10 @@
    "2283093": "2026-11-09T23:49:53+00:00",
    "2283096": "2026-11-09T23:49:52+00:00",
    "2283097": "2026-11-09T23:49:52+00:00",
-   "2283099": "2026-12-14T17:18:19+00:00",
+   "2283099": "2026-12-15T17:11:23+00:00",
    "2283103": "2026-11-09T23:49:52+00:00",
    "2283104": "2026-11-09T23:49:52+00:00",
-   "2283105": "2026-12-14T17:18:19+00:00",
+   "2283105": "2026-12-15T17:11:23+00:00",
    "2283107": "2026-11-09T23:49:51+00:00",
    "2283108": "2026-11-09T23:49:51+00:00",
    "2283112": "2026-11-09T23:49:51+00:00",
@@ -80588,7 +86085,7 @@
    "2293833": "2026-11-17T23:03:48+00:00",
    "2293869": "2026-11-17T23:03:48+00:00",
    "2293884": "2026-11-17T23:03:48+00:00",
-   "2293975": "2026-12-14T17:18:19+00:00",
+   "2293975": "2026-12-15T17:11:23+00:00",
    "2294004": "2026-11-19T22:45:40+00:00",
    "2294232": "2026-11-17T23:03:48+00:00",
    "2295197": "2026-11-18T22:39:47+00:00",
@@ -80675,7 +86172,7 @@
    "2307824": "2026-11-30T16:31:15+00:00",
    "2307831": "2026-11-30T16:31:15+00:00",
    "2307832": "2026-11-30T16:31:15+00:00",
-   "2307835": "2026-12-14T17:18:19+00:00",
+   "2307835": "2026-12-15T17:11:23+00:00",
    "2307838": "2026-12-01T17:15:51+00:00",
    "2307839": "2026-11-30T16:31:13+00:00",
    "2307840": "2026-11-30T16:31:12+00:00",
@@ -80714,7 +86211,7 @@
    "2309337": "2026-12-01T17:15:53+00:00",
    "2309338": "2026-12-01T17:15:53+00:00",
    "2309357": "2026-12-01T17:15:52+00:00",
-   "2309962": "2026-12-14T17:18:19+00:00",
+   "2309962": "2026-12-15T17:11:23+00:00",
    "2310970": "2026-12-02T17:26:04+00:00",
    "2310971": "2026-12-02T17:26:04+00:00",
    "2310973": "2026-12-02T17:26:04+00:00",
@@ -80745,7 +86242,7 @@
    "2312531": "2026-12-03T17:34:32+00:00",
    "2314151": "2026-12-04T16:30:09+00:00",
    "2314170": "2026-12-04T16:30:09+00:00",
-   "2314171": "2026-12-14T17:18:19+00:00",
+   "2314171": "2026-12-15T17:11:23+00:00",
    "2314172": "2026-12-04T16:30:07+00:00",
    "2314178": "2026-12-04T16:30:07+00:00",
    "2314191": "2026-12-04T16:30:07+00:00",
@@ -80770,9 +86267,9 @@
    "2316208": "2026-12-07T16:32:34+00:00",
    "2316209": "2026-12-07T16:32:33+00:00",
    "2316216": "2026-12-07T16:32:33+00:00",
-   "2316219": "2026-12-14T17:18:19+00:00",
+   "2316219": "2026-12-15T17:11:23+00:00",
    "2317707": "2026-12-08T16:34:09+00:00",
-   "2317721": "2026-12-14T17:18:19+00:00",
+   "2317721": "2026-12-15T17:11:23+00:00",
    "2317722": "2026-12-08T16:34:06+00:00",
    "2317743": "2026-12-08T16:34:06+00:00",
    "2317744": "2026-12-08T16:34:06+00:00",
@@ -80810,7 +86307,7 @@
    "2322486": "2026-12-11T16:59:20+00:00",
    "2322487": "2026-12-11T16:59:21+00:00",
    "2322493": "2026-12-11T16:59:20+00:00",
-   "2322540": "2026-12-14T17:18:19+00:00",
+   "2322540": "2026-12-15T17:11:23+00:00",
    "2322545": "2026-12-11T16:59:18+00:00",
    "2322546": "2026-12-11T16:59:18+00:00",
    "2322553": "2026-12-11T16:59:18+00:00",
@@ -80820,7 +86317,7 @@
    "2324482": "2026-12-14T17:05:23+00:00",
    "2324484": "2026-12-14T17:05:23+00:00",
    "2324499": "2026-12-14T17:05:21+00:00",
-   "2324500": "2026-12-14T17:18:19+00:00",
+   "2324500": "2026-12-15T17:11:23+00:00",
    "2324501": "2026-12-14T17:05:21+00:00",
    "2324504": "2026-12-14T17:05:21+00:00",
    "2324508": "2026-12-14T17:05:21+00:00",
@@ -80831,7 +86328,22 @@
    "2324521": "2026-12-14T17:05:20+00:00",
    "2324522": "2026-12-14T17:05:20+00:00",
    "2324575": "2026-12-14T17:05:18+00:00",
-   "2324612": "2026-12-14T17:05:18+00:00"
+   "2324612": "2026-12-14T17:05:18+00:00",
+   "2326061": "2026-12-15T16:59:46+00:00",
+   "2326068": "2026-12-15T16:59:44+00:00",
+   "2326069": "2026-12-15T16:59:44+00:00",
+   "2326071": "2026-12-15T16:59:44+00:00",
+   "2326072": "2026-12-15T16:59:44+00:00",
+   "2326076": "2026-12-15T16:59:44+00:00",
+   "2326086": "2026-12-15T16:59:43+00:00",
+   "2326099": "2026-12-15T16:59:43+00:00",
+   "2326128": "2026-12-15T16:59:43+00:00",
+   "2326155": "2026-12-15T16:59:43+00:00",
+   "2326162": "2026-12-15T16:59:43+00:00",
+   "2326189": "2026-12-15T16:59:42+00:00",
+   "2326223": "2026-12-15T16:59:42+00:00",
+   "2326242": "2026-12-15T16:59:42+00:00",
+   "2326246": "2026-12-15T16:59:42+00:00"
   },
   "iskur": {
    "00009855484": "2026-10-18T18:33:05+00:00",
@@ -81139,12 +86651,47 @@
    "00009931136": "2026-12-14T17:06:13+00:00",
    "00009931228": "2026-12-09T17:06:22+00:00",
    "00009931527": "2026-12-10T17:01:44+00:00",
+   "00009933076": "2026-12-15T17:00:35+00:00",
+   "00009933086": "2026-12-15T17:00:35+00:00",
+   "00009933088": "2026-12-15T17:00:36+00:00",
+   "00009933092": "2026-12-15T17:00:36+00:00",
+   "00009933094": "2026-12-15T17:00:36+00:00",
+   "00009933101": "2026-12-15T17:00:37+00:00",
+   "00009933106": "2026-12-15T17:00:37+00:00",
+   "00009933154": "2026-12-15T17:00:37+00:00",
+   "00009933159": "2026-12-15T17:00:37+00:00",
+   "00009933163": "2026-12-15T17:00:37+00:00",
+   "00009933164": "2026-12-15T17:00:38+00:00",
+   "00009933167": "2026-12-15T17:00:38+00:00",
+   "00009933172": "2026-12-15T17:00:38+00:00",
+   "00009933174": "2026-12-15T17:00:38+00:00",
+   "00009933182": "2026-12-15T17:00:38+00:00",
+   "00009933184": "2026-12-15T17:00:39+00:00",
+   "00009933204": "2026-12-15T17:00:39+00:00",
+   "00009933220": "2026-12-15T17:00:39+00:00",
+   "00009933224": "2026-12-15T17:00:40+00:00",
+   "00009933239": "2026-12-15T17:00:40+00:00",
+   "00009933252": "2026-12-15T17:00:40+00:00",
+   "00009933279": "2026-12-15T17:00:40+00:00",
+   "00009933284": "2026-12-15T17:00:41+00:00",
+   "00009933293": "2026-12-15T17:00:41+00:00",
+   "00009933307": "2026-12-15T17:00:41+00:00",
    "00009933319": "2026-12-11T17:00:16+00:00",
+   "00009933322": "2026-12-15T17:00:41+00:00",
+   "00009933335": "2026-12-15T17:00:41+00:00",
+   "00009933340": "2026-12-15T17:00:42+00:00",
    "00009933342": "2026-12-11T17:00:16+00:00",
+   "00009933348": "2026-12-15T17:00:42+00:00",
+   "00009933352": "2026-12-15T17:00:42+00:00",
+   "00009933358": "2026-12-15T17:00:42+00:00",
+   "00009933359": "2026-12-15T17:00:43+00:00",
+   "00009933369": "2026-12-15T17:00:43+00:00",
+   "00009933389": "2026-12-15T17:00:43+00:00",
    "00009933463": "2026-12-11T17:00:16+00:00",
    "00009933468": "2026-12-11T17:00:17+00:00",
    "00009933482": "2026-12-11T17:00:18+00:00",
    "00009933498": "2026-12-11T17:00:18+00:00",
+   "00009933512": "2026-12-15T17:00:43+00:00",
    "00009933528": "2026-12-11T17:00:18+00:00",
    "00009933547": "2026-12-11T17:00:19+00:00",
    "00009933560": "2026-12-11T17:00:19+00:00",
@@ -81152,21 +86699,61 @@
    "00009933584": "2026-12-11T17:00:19+00:00",
    "00009933590": "2026-12-11T17:00:20+00:00",
    "00009933597": "2026-12-11T17:00:20+00:00",
+   "00009933603": "2026-12-15T17:00:44+00:00",
    "00009933604": "2026-12-11T17:00:20+00:00",
+   "00009933606": "2026-12-15T17:00:44+00:00",
+   "00009933612": "2026-12-15T17:00:44+00:00",
+   "00009933624": "2026-12-15T17:00:45+00:00",
    "00009933644": "2026-12-11T17:00:20+00:00",
+   "00009933650": "2026-12-15T17:00:45+00:00",
+   "00009933653": "2026-12-15T17:00:45+00:00",
+   "00009933670": "2026-12-15T17:00:45+00:00",
+   "00009933679": "2026-12-15T17:00:46+00:00",
+   "00009933691": "2026-12-15T17:00:46+00:00",
+   "00009933694": "2026-12-15T17:00:46+00:00",
+   "00009933698": "2026-12-15T17:00:46+00:00",
+   "00009933699": "2026-12-15T17:00:47+00:00",
+   "00009933704": "2026-12-15T17:00:47+00:00",
+   "00009933705": "2026-12-15T17:00:47+00:00",
+   "00009933706": "2026-12-15T17:00:47+00:00",
    "00009933709": "2026-12-11T17:00:21+00:00",
+   "00009933711": "2026-12-15T17:00:44+00:00",
    "00009933714": "2026-12-11T17:00:21+00:00",
+   "00009933727": "2026-12-15T17:00:48+00:00",
+   "00009933734": "2026-12-15T17:00:48+00:00",
    "00009933742": "2026-12-11T17:00:21+00:00",
+   "00009933764": "2026-12-15T17:00:48+00:00",
+   "00009933772": "2026-12-15T17:00:48+00:00",
+   "00009933778": "2026-12-15T17:00:49+00:00",
+   "00009933780": "2026-12-15T17:00:49+00:00",
+   "00009933785": "2026-12-15T17:00:49+00:00",
+   "00009933786": "2026-12-15T17:00:49+00:00",
+   "00009933789": "2026-12-15T17:00:50+00:00",
+   "00009933797": "2026-12-15T17:00:50+00:00",
+   "00009933811": "2026-12-15T17:00:50+00:00",
    "00009933815": "2026-12-11T17:00:22+00:00",
+   "00009933816": "2026-12-15T17:00:50+00:00",
+   "00009933817": "2026-12-15T17:00:50+00:00",
+   "00009933819": "2026-12-15T17:00:51+00:00",
+   "00009933823": "2026-12-15T17:00:51+00:00",
    "00009933834": "2026-12-11T17:00:22+00:00",
    "00009933876": "2026-12-11T17:00:22+00:00",
+   "00009933878": "2026-12-15T17:00:51+00:00",
+   "00009933880": "2026-12-15T17:00:51+00:00",
    "00009933910": "2026-12-11T17:00:21+00:00",
+   "00009933912": "2026-12-15T17:00:52+00:00",
+   "00009933925": "2026-12-15T17:00:52+00:00",
+   "00009933928": "2026-12-15T17:00:53+00:00",
    "00009933947": "2026-12-11T17:00:22+00:00",
+   "00009933965": "2026-12-15T17:00:54+00:00",
    "00009933977": "2026-12-11T17:00:23+00:00",
    "00009933993": "2026-12-11T17:00:23+00:00",
    "00009934014": "2026-12-11T17:00:23+00:00",
    "00009934031": "2026-12-11T17:00:24+00:00",
    "00009934046": "2026-12-11T17:00:25+00:00",
+   "00009934097": "2026-12-15T17:00:54+00:00",
+   "00009934101": "2026-12-15T17:00:55+00:00",
+   "00009934115": "2026-12-15T17:00:55+00:00",
    "00009934117": "2026-12-11T17:00:25+00:00",
    "00009934135": "2026-12-11T17:00:26+00:00",
    "00009934479": "2026-12-14T17:06:13+00:00",
@@ -81223,6 +86810,7 @@
    "320d07cc-b5bc-4bab-9541-6c1100def856": "2026-10-19T14:24:16+00:00",
    "324b137e-63a5-49ac-a384-3205bdc9ce21": "2026-12-14T17:07:00+00:00",
    "35749108-46fb-4b62-bc89-3700f1525802": "2026-11-02T23:12:41+00:00",
+   "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2": "2026-12-15T17:01:14+00:00",
    "378b8c4b-4957-4880-98fb-008725c4f164": "2026-12-11T17:01:13+00:00",
    "39c5ca3c-3571-485b-b226-2ff559360a0a": "2026-10-28T21:56:45+00:00",
    "39d5a688-3b17-48de-a123-9140f55af29e": "2026-10-18T18:55:22+00:00",
@@ -81237,7 +86825,9 @@
    "4f7526a3-f38f-4117-913d-df615e9d8b78": "2026-10-18T18:55:22+00:00",
    "501d5938-7861-4c13-85d7-08c4109e5ed3": "2026-12-01T17:16:30+00:00",
    "51fd7921-cfbe-482f-8e2f-b8a569a605d0": "2026-11-03T21:12:10+00:00",
+   "53df86f7-69bf-484f-819f-3ae498355b41": "2026-12-15T17:01:23+00:00",
    "54ca1398-d1f3-4153-b224-432afdb2fbfc": "2026-12-14T17:06:34+00:00",
+   "55f1bfc2-2536-4118-a2e9-70d470bbcc50": "2026-12-15T17:01:31+00:00",
    "56b19c9c-b32c-45ae-8fdc-101d776c8df3": "2026-10-20T18:11:00+00:00",
    "5976effc-ff4b-49b1-a5d7-c08d82d81636": "2026-10-22T19:37:19+00:00",
    "5a71a4f2-6023-4194-822c-01e687eb9b15": "2026-10-18T18:55:22+00:00",
@@ -81259,6 +86849,7 @@
    "793cd518-1ca4-4e15-90ee-58989b15bd08": "2026-10-26T09:25:28+00:00",
    "7cc8cb95-4799-4879-a104-8362bf62ca4d": "2026-11-24T16:38:21+00:00",
    "7ea1c008-810a-4f76-bd26-a673d1d7ed4c": "2026-12-08T16:35:10+00:00",
+   "80bfcf58-ee4c-42de-b2e1-55d33812395e": "2026-12-15T17:01:06+00:00",
    "821e19f7-68cb-4a86-ab43-808a1aa7ee69": "2026-12-10T17:01:54+00:00",
    "826fbdb8-f082-4294-9ac6-cd0abd98a7c9": "2026-10-18T18:55:22+00:00",
    "84e11358-b080-4b29-ae1e-3ab83bd8f689": "2026-11-06T21:05:33+00:00",
@@ -82113,7 +87704,25 @@
    "20261214-4-6.pdf": "2026-12-14T17:05:43+00:00",
    "20261214-4-7.pdf": "2026-12-14T17:05:43+00:00",
    "20261214-4-8.pdf": "2026-12-14T17:05:44+00:00",
-   "20261214-4-9.pdf": "2026-12-14T17:05:44+00:00"
+   "20261214-4-9.pdf": "2026-12-14T17:05:44+00:00",
+   "20261215-4-1.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-10.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-11.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-12.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-13.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-14.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-15.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-16.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-17.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-18.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-2.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-3.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-4.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-5.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-6.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-7.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-8.pdf": "2026-12-15T17:00:10+00:00",
+   "20261215-4-9.pdf": "2026-12-15T17:00:10+00:00"
   }
  },
  "skipped": {
@@ -84157,6 +89766,76 @@
    "t": "TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı",
    "why": "engelli kontenjanı"
   },
+  "ilangov:2326068": {
+   "d": "2026-12-15T16:59:44+00:00",
+   "t": "Mardin Artuklu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "ilangov:2326069": {
+   "d": "2026-12-15T16:59:44+00:00",
+   "t": "Kapadokya Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "ilangov:2326071": {
+   "d": "2026-12-15T16:59:44+00:00",
+   "t": "Kapadokya Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  "ilangov:2326072": {
+   "d": "2026-12-15T16:59:44+00:00",
+   "t": "İstanbul Topkapı Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "ilangov:2326076": {
+   "d": "2026-12-15T16:59:44+00:00",
+   "t": "İstanbul Topkapı Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  "ilangov:2326086": {
+   "d": "2026-12-15T16:59:43+00:00",
+   "t": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  "ilangov:2326099": {
+   "d": "2026-12-15T16:59:43+00:00",
+   "t": "Giresun Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "ilangov:2326128": {
+   "d": "2026-12-15T16:59:43+00:00",
+   "t": "Hacettepe Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  "ilangov:2326155": {
+   "d": "2026-12-15T16:59:43+00:00",
+   "t": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  "ilangov:2326162": {
+   "d": "2026-12-15T16:59:43+00:00",
+   "t": "İbn Haldun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "ilangov:2326189": {
+   "d": "2026-12-15T16:59:42+00:00",
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "ilangov:2326223": {
+   "d": "2026-12-15T16:59:42+00:00",
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  "ilangov:2326242": {
+   "d": "2026-12-15T16:59:42+00:00",
+   "t": "Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  "ilangov:2326246": {
+   "d": "2026-12-15T16:59:42+00:00",
+   "t": "Yüksek İhtisas Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı",
+   "why": "akademik kadro"
+  },
   "iskur:00009862271": {
    "d": "2026-10-21T19:45:45+00:00",
    "t": "Mekaniker-Lokomotif",
@@ -85592,14 +91271,184 @@
    "t": "Şoför-Yük Taşıma",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933076": {
+   "d": "2026-12-15T17:00:35+00:00",
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933086": {
+   "d": "2026-12-15T17:00:35+00:00",
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933088": {
+   "d": "2026-12-15T17:00:36+00:00",
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933092": {
+   "d": "2026-12-15T17:00:36+00:00",
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933094": {
+   "d": "2026-12-15T17:00:36+00:00",
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933101": {
+   "d": "2026-12-15T17:00:37+00:00",
+   "t": "Petrol ve Doğal Gaz Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933106": {
+   "d": "2026-12-15T17:00:37+00:00",
+   "t": "Makine Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933154": {
+   "d": "2026-12-15T17:00:37+00:00",
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933159": {
+   "d": "2026-12-15T17:00:37+00:00",
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933163": {
+   "d": "2026-12-15T17:00:37+00:00",
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933164": {
+   "d": "2026-12-15T17:00:38+00:00",
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933167": {
+   "d": "2026-12-15T17:00:38+00:00",
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933172": {
+   "d": "2026-12-15T17:00:38+00:00",
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933174": {
+   "d": "2026-12-15T17:00:38+00:00",
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933182": {
+   "d": "2026-12-15T17:00:38+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933184": {
+   "d": "2026-12-15T17:00:39+00:00",
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933204": {
+   "d": "2026-12-15T17:00:39+00:00",
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933220": {
+   "d": "2026-12-15T17:00:39+00:00",
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933224": {
+   "d": "2026-12-15T17:00:40+00:00",
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933239": {
+   "d": "2026-12-15T17:00:40+00:00",
+   "t": "Endüstri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933252": {
+   "d": "2026-12-15T17:00:40+00:00",
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933279": {
+   "d": "2026-12-15T17:00:40+00:00",
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933284": {
+   "d": "2026-12-15T17:00:41+00:00",
+   "t": "Elektrik-Elektronik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933293": {
+   "d": "2026-12-15T17:00:41+00:00",
+   "t": "Avukat",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933307": {
+   "d": "2026-12-15T17:00:41+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
   "iskur:00009933319": {
    "d": "2026-12-11T17:00:16+00:00",
    "t": "Teknik Servis Elemanı",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933322": {
+   "d": "2026-12-15T17:00:41+00:00",
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933335": {
+   "d": "2026-12-15T17:00:41+00:00",
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933340": {
+   "d": "2026-12-15T17:00:42+00:00",
+   "t": "Bilgisayar Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
   "iskur:00009933342": {
    "d": "2026-12-11T17:00:16+00:00",
    "t": "Aşçıbaşı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933348": {
+   "d": "2026-12-15T17:00:42+00:00",
+   "t": "Uzman Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933352": {
+   "d": "2026-12-15T17:00:42+00:00",
+   "t": "Çevre Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933358": {
+   "d": "2026-12-15T17:00:42+00:00",
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933359": {
+   "d": "2026-12-15T17:00:43+00:00",
+   "t": "Çevre Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933369": {
+   "d": "2026-12-15T17:00:43+00:00",
+   "t": "Büro Memuru (Genel)",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933389": {
+   "d": "2026-12-15T17:00:43+00:00",
+   "t": "Diyetisyen (Beslenme Uzmanı)",
    "why": "meslek alanınızla ilgili değil"
   },
   "iskur:00009933463": {
@@ -85620,6 +91469,11 @@
   "iskur:00009933498": {
    "d": "2026-12-11T17:00:18+00:00",
    "t": "Bulaşıkçı (Stevard)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933512": {
+   "d": "2026-12-15T17:00:43+00:00",
+   "t": "Ambar/Depo Görevlisi",
    "why": "meslek alanınızla ilgili değil"
   },
   "iskur:00009933528": {
@@ -85657,34 +91511,189 @@
    "t": "Fırıncı",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933603": {
+   "d": "2026-12-15T17:00:44+00:00",
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
   "iskur:00009933604": {
    "d": "2026-12-11T17:00:20+00:00",
    "t": "Aşçı Yardımcısı",
    "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933606": {
+   "d": "2026-12-15T17:00:44+00:00",
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933612": {
+   "d": "2026-12-15T17:00:44+00:00",
+   "t": "Ambar/Depo Görevlisi",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933624": {
+   "d": "2026-12-15T17:00:45+00:00",
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
   },
   "iskur:00009933644": {
    "d": "2026-12-11T17:00:20+00:00",
    "t": "Aşçı",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933650": {
+   "d": "2026-12-15T17:00:45+00:00",
+   "t": "Arşivci",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933653": {
+   "d": "2026-12-15T17:00:45+00:00",
+   "t": "Harita Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933670": {
+   "d": "2026-12-15T17:00:45+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933679": {
+   "d": "2026-12-15T17:00:46+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933691": {
+   "d": "2026-12-15T17:00:46+00:00",
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933694": {
+   "d": "2026-12-15T17:00:46+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933698": {
+   "d": "2026-12-15T17:00:46+00:00",
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933699": {
+   "d": "2026-12-15T17:00:47+00:00",
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933704": {
+   "d": "2026-12-15T17:00:47+00:00",
+   "t": "Jeofizik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933705": {
+   "d": "2026-12-15T17:00:47+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933706": {
+   "d": "2026-12-15T17:00:47+00:00",
+   "t": "Kimya Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
   "iskur:00009933709": {
    "d": "2026-12-11T17:00:21+00:00",
    "t": "Aşçı",
    "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933711": {
+   "d": "2026-12-15T17:00:44+00:00",
+   "t": "Jeoloji Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
   },
   "iskur:00009933714": {
    "d": "2026-12-11T17:00:21+00:00",
    "t": "Aşçı Yardımcısı",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933727": {
+   "d": "2026-12-15T17:00:48+00:00",
+   "t": "Enerji Sistemleri Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933734": {
+   "d": "2026-12-15T17:00:48+00:00",
+   "t": "Harita Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
   "iskur:00009933742": {
    "d": "2026-12-11T17:00:21+00:00",
    "t": "Aşçı",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933764": {
+   "d": "2026-12-15T17:00:48+00:00",
+   "t": "İnşaat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933772": {
+   "d": "2026-12-15T17:00:48+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933778": {
+   "d": "2026-12-15T17:00:49+00:00",
+   "t": "Jeofizik Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933780": {
+   "d": "2026-12-15T17:00:49+00:00",
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933785": {
+   "d": "2026-12-15T17:00:49+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933786": {
+   "d": "2026-12-15T17:00:49+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933789": {
+   "d": "2026-12-15T17:00:50+00:00",
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933797": {
+   "d": "2026-12-15T17:00:50+00:00",
+   "t": "Ziraat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933811": {
+   "d": "2026-12-15T17:00:50+00:00",
+   "t": "Ziraat Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
   "iskur:00009933815": {
    "d": "2026-12-11T17:00:22+00:00",
    "t": "Aşçı Yardımcısı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933816": {
+   "d": "2026-12-15T17:00:50+00:00",
+   "t": "Makine Mühendisi",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "iskur:00009933817": {
+   "d": "2026-12-15T17:00:50+00:00",
+   "t": "Muhasebe Meslek Elemanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933819": {
+   "d": "2026-12-15T17:00:51+00:00",
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933823": {
+   "d": "2026-12-15T17:00:51+00:00",
+   "t": "Harita Teknisyeni",
    "why": "meslek alanınızla ilgili değil"
   },
   "iskur:00009933834": {
@@ -85697,14 +91706,44 @@
    "t": "Temizlik Görevlisi",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933878": {
+   "d": "2026-12-15T17:00:51+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933880": {
+   "d": "2026-12-15T17:00:51+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
   "iskur:00009933910": {
    "d": "2026-12-11T17:00:21+00:00",
    "t": "Fırıncı",
    "why": "meslek alanınızla ilgili değil"
   },
+  "iskur:00009933912": {
+   "d": "2026-12-15T17:00:52+00:00",
+   "t": "Harita Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933925": {
+   "d": "2026-12-15T17:00:52+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933928": {
+   "d": "2026-12-15T17:00:53+00:00",
+   "t": "Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni",
+   "why": "meslek alanınızla ilgili değil"
+  },
   "iskur:00009933947": {
    "d": "2026-12-11T17:00:22+00:00",
    "t": "Servis Elemanı (Garson)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009933965": {
+   "d": "2026-12-15T17:00:54+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
    "why": "meslek alanınızla ilgili değil"
   },
   "iskur:00009933977": {
@@ -85730,6 +91769,21 @@
   "iskur:00009934046": {
    "d": "2026-12-11T17:00:25+00:00",
    "t": "Servis Elemanı (Garson)",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009934097": {
+   "d": "2026-12-15T17:00:54+00:00",
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009934101": {
+   "d": "2026-12-15T17:00:55+00:00",
+   "t": "Büro Yönetimi ve Yönetici Asistanı",
+   "why": "meslek alanınızla ilgili değil"
+  },
+  "iskur:00009934115": {
+   "d": "2026-12-15T17:00:55+00:00",
+   "t": "Diğer Teknisyen ve Teknikerler",
    "why": "meslek alanınızla ilgili değil"
   },
   "iskur:00009934117": {
@@ -85907,6 +91961,11 @@
    "t": "ORMAN GENEL MÜDÜRLÜĞÜ - 2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI) ALIM İLANI",
    "why": "farklı meslek (sertifika gerekir)"
   },
+  "kariyerkapisi:362da3b6-7f28-42d7-abb0-fd8c9d7ceee2": {
+   "d": "2026-12-15T17:01:14+00:00",
+   "t": "ADALET BAKANLIĞI - 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
   "kariyerkapisi:378b8c4b-4957-4880-98fb-008725c4f164": {
    "d": "2026-12-11T17:01:13+00:00",
    "t": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI",
@@ -85947,10 +92006,20 @@
    "t": "DOKUZ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL İLANI",
    "why": "aynı ilanın metnine göre: akademik kadro (ALES gerekir)"
   },
+  "kariyerkapisi:53df86f7-69bf-484f-819f-3ae498355b41": {
+   "d": "2026-12-15T17:01:23+00:00",
+   "t": "ADALET BAKANLIĞI - 18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
+   "why": "aynı ilanın metnine göre: sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
   "kariyerkapisi:54ca1398-d1f3-4153-b224-432afdb2fbfc": {
    "d": "2026-12-14T17:06:34+00:00",
    "t": "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
    "why": "aynı ilanın metnine göre: bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "kariyerkapisi:55f1bfc2-2536-4118-a2e9-70d470bbcc50": {
+   "d": "2026-12-15T17:01:31+00:00",
+   "t": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
   },
   "kariyerkapisi:5976effc-ff4b-49b1-a5d7-c08d82d81636": {
    "d": "2026-10-22T19:37:19+00:00",
@@ -86011,6 +92080,11 @@
    "d": "2026-12-08T16:35:10+00:00",
    "t": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 08.12.2026 Tarihli",
    "why": "aynı ilanın metnine göre: akademik kadro (doktora gerekir)"
+  },
+  "kariyerkapisi:80bfcf58-ee4c-42de-b2e1-55d33812395e": {
+   "d": "2026-12-15T17:01:06+00:00",
+   "t": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4B SÖZLEŞMELİ PERSONEL ALIMII",
+   "why": "aynı ilanın metnine göre: akademik kadro (ALES gerekir)"
   },
   "kariyerkapisi:821e19f7-68cb-4a86-ab43-808a1aa7ee69": {
    "d": "2026-12-10T17:01:54+00:00",
@@ -87726,6 +93800,51 @@
    "d": "2026-12-14T17:05:44+00:00",
    "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
    "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261215-4-10.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261215-4-11.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
+  },
+  "resmigazete:20261215-4-12.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261215-4-13.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261215-4-14.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "4/B (SÖZLEŞMELİ) PERSONEL ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "resmigazete:20261215-4-15.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (ALES gerekir)"
+  },
+  "resmigazete:20261215-4-16.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "ARAŞTIRMA GÖREVLİSİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Y",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261215-4-17.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261215-4-2.pdf": {
+   "d": "2026-12-15T17:00:10+00:00",
+   "t": "SÖZLEŞMELİ MÜHENDİS ALIM İLANI 657 sayılı Devlet Memurları Kanununun 4/B maddesi kapsamında, 06.06.1978 tarihli ve 7/157",
+   "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
   }
  }
 }
