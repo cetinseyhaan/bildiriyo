@@ -107050,6 +107050,170 @@
    "sent": true,
    "t": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 77 SÜREKLİ İŞÇİ ALIMI",
    "why": "ilan metni okunamadı, şartları kontrol edin"
+  },
+  {
+   "d": "2026-12-23T20:53:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "naci",
+    "nuh",
+    "ogret",
+    "unive",
+    "uyesi",
+    "yazga"
+   ],
+   "sent": false,
+   "t": "Nuh Naci Yazgan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-23T20:53:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "iptal",
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-23T20:53:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "iptal",
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-23T20:53:06+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "erbak",
+    "necme",
+    "ogret",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Necmettin Erbakan Üniversitesi Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-23T20:53:07+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilim",
+    "ogret",
+    "sagli",
+    "unive",
+    "uyesi"
+   ],
+   "sent": false,
+   "t": "Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-23T20:53:07+00:00",
+   "dec": "skip",
+   "k": "sozlesmeli personel",
+   "o": [
+    "balik",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Balıkesir Üniversitesi Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-23T20:53:26+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "adale",
+    "bakan"
+   ],
+   "sent": false,
+   "t": "2027 YILI NOTERLİK ÜCRET TARİFESİ",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-23T20:53:26+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "naci",
+    "nuh",
+    "unive",
+    "yazga"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  {
+   "d": "2026-12-23T20:53:26+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "mersi",
+    "unive"
+   ],
+   "sent": false,
+   "t": "İPTAL İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan aşağıdaki tablolarda bilgileri yer alan kadro ",
+   "why": "iptal duyurusu"
+  },
+  {
+   "d": "2026-12-23T20:53:26+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "erbak",
+    "necme",
+    "unive"
+   ],
+   "sent": false,
+   "t": "Üniversitemizin aşağıda belirtilen birimlerinde boş bulunan kadrolarına 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyel",
+   "why": "akademik kadro (2547 sayılı Kanun)"
+  },
+  {
+   "d": "2026-12-23T20:53:26+00:00",
+   "dec": "skip",
+   "k": "personel",
+   "o": [
+    "balik",
+    "carsa",
+    "cesit",
+    "diske",
+    "salih",
+    "unive"
+   ],
+   "sent": false,
+   "t": "SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  {
+   "d": "2026-12-23T20:53:26+00:00",
+   "dec": "skip",
+   "k": "",
+   "o": [
+    "bilim",
+    "sagli",
+    "unive"
+   ],
+   "sent": false,
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
   }
  ],
  "enrich_fail": {
@@ -107244,8 +107408,8 @@
   },
   "iskur": {
    "alerted": true,
-   "error": "RetryError: HTTPSConnectionPool(host='esube.iskur.gov.tr', port=443): Max retries exceeded with url: /Istihdam/AcikIsIlanAra.aspx (Caused by ResponseError('too many 503 error responses'))",
-   "fails": 1
+   "error": "ConnectionError: HTTPSConnectionPool(host='esube.iskur.gov.tr', port=443): Max retries exceeded with url: /Istihdam/AcikIsIlanAra.aspx (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+   "fails": 2
   },
   "kamuilan": {
    "alerted": false,
@@ -107935,7 +108099,13 @@
    "2333795": "2026-12-22T20:57:45+00:00",
    "2333826": "2026-12-22T20:57:44+00:00",
    "2333837": "2026-12-22T20:57:44+00:00",
-   "2333858": "2026-12-22T20:57:44+00:00"
+   "2333858": "2026-12-22T20:57:44+00:00",
+   "2335309": "2026-12-23T20:53:07+00:00",
+   "2335310": "2026-12-23T20:53:07+00:00",
+   "2335324": "2026-12-23T20:53:06+00:00",
+   "2335331": "2026-12-23T20:53:06+00:00",
+   "2335333": "2026-12-23T20:53:06+00:00",
+   "2335336": "2026-12-23T20:53:06+00:00"
   },
   "iskur": {
    "00009855484": "2026-10-18T18:33:05+00:00",
@@ -108451,6 +108621,7 @@
    "727b6946-c0fe-493f-a9e1-a0d668eabca2": "2026-10-18T18:55:22+00:00",
    "72e593aa-e1b5-43c4-a4c5-63da01a63ef9": "2026-10-18T18:55:22+00:00",
    "7726dd9c-56dd-49e0-a0b2-a098e6c57b8a": "2026-10-22T19:37:10+00:00",
+   "77de54d9-3a42-4d02-95f7-5d843fba5a11": "2026-12-23T20:58:48+00:00",
    "78c6412a-1faa-4e44-bfe7-d767ae715f85": "2026-12-17T16:06:38+00:00",
    "792f9c98-5650-4999-aa3d-b6505ed2e8b5": "2026-12-17T16:06:47+00:00",
    "793cd518-1ca4-4e15-90ee-58989b15bd08": "2026-10-26T09:25:28+00:00",
@@ -109441,7 +109612,19 @@
    "20261222-4-6.pdf": "2026-12-22T20:58:11+00:00",
    "20261222-4-7.pdf": "2026-12-22T20:58:11+00:00",
    "20261222-4-8.pdf": "2026-12-22T20:58:11+00:00",
-   "20261222-4-9.pdf": "2026-12-22T20:58:11+00:00"
+   "20261222-4-9.pdf": "2026-12-22T20:58:11+00:00",
+   "20261223-4-1.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-10.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-11.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-12.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-2.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-3.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-4.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-5.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-6.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-7.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-8.pdf": "2026-12-23T20:53:26+00:00",
+   "20261223-4-9.pdf": "2026-12-23T20:53:26+00:00"
   }
  },
  "skipped": {
@@ -111820,6 +112003,36 @@
    "t": "Eskişehir Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
    "why": "akademik kadro (doktora gerekir)"
   },
+  "ilangov:2335309": {
+   "d": "2026-12-23T20:53:07+00:00",
+   "t": "Balıkesir Üniversitesi Sözleşmeli Personel Alım İlanı",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "ilangov:2335310": {
+   "d": "2026-12-23T20:53:07+00:00",
+   "t": "Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "ilangov:2335324": {
+   "d": "2026-12-23T20:53:06+00:00",
+   "t": "Necmettin Erbakan Üniversitesi Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "ilangov:2335331": {
+   "d": "2026-12-23T20:53:06+00:00",
+   "t": "İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "why": "iptal duyurusu"
+  },
+  "ilangov:2335333": {
+   "d": "2026-12-23T20:53:06+00:00",
+   "t": "İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "why": "iptal duyurusu"
+  },
+  "ilangov:2335336": {
+   "d": "2026-12-23T20:53:06+00:00",
+   "t": "Nuh Naci Yazgan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "why": "akademik kadro (doktora gerekir)"
+  },
   "iskur:00009862271": {
    "d": "2026-10-21T19:45:45+00:00",
    "t": "Mekaniker-Lokomotif",
@@ -114095,6 +114308,11 @@
    "t": "GALATASARAY ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
    "why": "sözleşmeli bilişim personeli: tüm kadrolar en az 3 yıl deneyim istiyor"
   },
+  "kariyerkapisi:77de54d9-3a42-4d02-95f7-5d843fba5a11": {
+   "d": "2026-12-23T20:58:48+00:00",
+   "t": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "why": "aynı ilanın metnine göre: akademik kadro (doktora gerekir)"
+  },
   "kariyerkapisi:792f9c98-5650-4999-aa3d-b6505ed2e8b5": {
    "d": "2026-12-17T16:06:47+00:00",
    "t": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
@@ -116134,6 +116352,36 @@
    "d": "2026-12-22T20:58:11+00:00",
    "t": "MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
    "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "resmigazete:20261223-4-1.pdf": {
+   "d": "2026-12-23T20:53:26+00:00",
+   "t": "2027 YILI NOTERLİK ÜCRET TARİFESİ",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "resmigazete:20261223-4-10.pdf": {
+   "d": "2026-12-23T20:53:26+00:00",
+   "t": "Üniversitemizin aşağıda belirtilen birimlerinde boş bulunan kadrolarına 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyel",
+   "why": "akademik kadro (2547 sayılı Kanun)"
+  },
+  "resmigazete:20261223-4-11.pdf": {
+   "d": "2026-12-23T20:53:26+00:00",
+   "t": "SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
+   "why": "bölüm şartı Kamu Yönetimi (lisans) veya İş Sağlığı ve Güvenliği (ön lisans) içermiyor"
+  },
+  "resmigazete:20261223-4-12.pdf": {
+   "d": "2026-12-23T20:53:26+00:00",
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261223-4-2.pdf": {
+   "d": "2026-12-23T20:53:26+00:00",
+   "t": "ÖĞRETİM ÜYESİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili",
+   "why": "akademik kadro (doktora gerekir)"
+  },
+  "resmigazete:20261223-4-3.pdf": {
+   "d": "2026-12-23T20:53:26+00:00",
+   "t": "İPTAL İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan aşağıdaki tablolarda bilgileri yer alan kadro ",
+   "why": "iptal duyurusu"
   }
  }
 }
